@@ -5,7 +5,7 @@
 >
 > 把本机正在运行的 **WorkBuddy 桌面版**（腾讯 CodeBuddy）接进 DSH：右栏面板 + 三个模型工具，把活真的派出去。
 
-派出去的是真活：默认角色 `general-purpose` 在**这台机器上**有自己的 Read / Write / Edit / Bash / PowerShell / Glob / Grep / WebFetch / WebSearch / Skill 和独立 shell。你在 DSH 里看到的不是"另一个聊天框"，而是一个真的会动文件、跑命令的工位。
+派出去的是真活：默认角色 `general-purpose` 在**这台机器上**有自己的 Read / Write / Edit / Bash / PowerShell / Glob / Grep / WebFetch / WebSearch / Skill 和独立 shell。它真的会动文件、跑命令，不是一个聊天框。
 
 ```
 DSH 对话 / 右栏面板  ──派活──▶  WorkBuddy 网关  ──▶  codebuddy agent（本机，有工具）
